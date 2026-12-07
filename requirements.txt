@@ -1,0 +1,10 @@
+Packages and versions used:
+spacenet==0.0.2
+numpy==2.0.0
+matplotlib==3.11.1
+scipy==1.16.2
+pandas==2.3.3
+networkx==3.5
+seaborn==0.13.2
+scikit-learn==1.7.1
+scikit-network==0.33.5
